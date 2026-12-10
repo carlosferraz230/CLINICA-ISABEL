@@ -1,1 +1,103 @@
-<p>footer-component works!</p>
+<footer class="section-footer">
+  <div class="footer-container">
+    <div class="footer-info">
+      <!-- Bloco 1: Marca e Dados Legais -->
+      <div class="footer-col brand-col">
+        <div class="icone-title">
+          <span class="icone"><i class="pi pi-heart"></i></span>
+          <h2 class="brand-name">Clínica Isabel</h2>
+        </div>
+
+        <p class="footer-description">
+          Medicina centrada na pessoa, diagnóstico preventivo e cuidado contínuo.
+          Nosso compromisso é com a sua saúde física e emocional ao longo de toda a vida.
+        </p>
+
+        <div class="legal-info">
+          <p><strong>Directora Técnica:</strong> {{ technicalDirector }} — {{ address }}</p>
+          <p>Registo de Qualificação de Especialista (RQE): {{ qualifiedRegist }}</p>
+          <p>Cadastro Nacional de Estabelecimento de Saúde (CNES): {{ registNationalPlace }}</p>
+        </div>
+      </div>
+
+      <!-- Bloco 2: Unidades -->
+      <div class="footer-col">
+        <h3 class="col-title">UNIDADES DE ATENDIMENTO</h3>
+        <ul class="info-list">
+          <li>
+            <i class="pi pi-home footer-icone"></i>
+            <span><strong>Unidade Cazenga:</strong> {{ cazengaUnit }}</span>
+          </li>
+          <li>
+            <i class="pi pi-home footer-icone"></i>
+            <span><strong>Unidade Viana:</strong> {{ vianaUnit }}</span>
+          </li>
+          <li>
+            <i class="pi pi-clock footer-icone"></i>
+            <span>{{ timeOpen }}</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Bloco 3: Canais Directos -->
+      <div class="footer-col">
+        <h3 class="col-title">CANAIS DIRECTOS DE ACOLHIMENTO</h3>
+        <ul class="info-list">
+          <li>
+            <i class="pi pi-phone footer-icone"></i>
+            <a [href]="'tel:+244' + phoneNumber">
+              Central Telefónica: (+244) {{ phoneNumber }}
+            </a>
+          </li>
+          <li>
+            <i class="pi pi-whatsapp footer-icone"></i>
+            <a [href]="'https://wa.me/244' + whatsappNumber" target="_blank" rel="noopener">
+              WhatsApp Pacientes: (+244) {{ whatsappNumber }}
+            </a>
+          </li>
+          <li>
+            <i class="pi pi-envelope footer-icone"></i>
+            <a [href]="'mailto:' + email">{{ email }}</a>
+          </li>
+        </ul>
+
+        <p class="more-info">
+          Para urgências ou emergências com risco de vida, ligue imediatamente
+          ou procure o pronto-socorro mais próximo.
+        </p>
+      </div>
+
+      <!-- Bloco 4: Idiomas e Conformidade -->
+      <div class="footer-col">
+        <h3 class="col-title">IDIOMAS DE ATENDIMENTO</h3>
+        <ul class="info-list">
+          <li>
+            <i class="pi pi-language footer-icone"></i>
+            <span>Português, Inglês, Francês, Kimbundo e Lingala</span>
+          </li>
+        </ul>
+
+        <p class="more-info">
+          Atendimento particular e enviamos a factura por email e outros meios de comunicação.
+        </p>
+
+        <div class="legal-badge">
+          <i class="pi pi-verified"></i>
+          <span>Conformidade com a LGPD e Sigilo Médico CFM.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Barra de Copyright -->
+    <div class="copyright-info">
+      <p class="copyright">© 2026 Clínica Isabel. Todos os direitos reservados.</p>
+      <div class="footer-links">
+        <a href="#">Privacidade &amp; LGPD</a>
+        <span>·</span>
+        <a href="#">Termos de Uso</a>
+        <span>·</span>
+        <a href="#">Regulamentação Telemedicina CFM nº 2.314/2022</a>
+      </div>
+    </div>
+  </div>
+</footer>

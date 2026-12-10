@@ -1,0 +1,87 @@
+<section class="section-inicio">
+  <div class="inicio-container">
+    <div class="section-inicio-content">
+      <!-- Coluna Esquerda -->
+      <div class="first-card-info--left">
+        <div class="hero-kicker">
+          <i class="pi pi-heart-fill"></i>
+          <span>MEDICINA CENTRADA NO SER HUMANO</span>
+        </div>
+
+        <h1 class="hero-title">
+          Cuidado que escuta, acolhe e acompanha cada etapa da sua vida.
+        </h1>
+
+        <p class="hero-description">
+          Na <strong>Clínica Isabel</strong>, tempo não é pressa: cada consulta dura no
+          mínimo 45 minutos com escuta atenta, planos de saúde personalizados e
+          comunicação contínua via WhatsApp antes, durante e após o seu atendimento.
+        </p>
+
+        <div class="btn-section">
+          <button type="button" class="btn-agend">
+            <i class="pi pi-calendar"></i>
+            <span>Agendar Consulta Online</span>
+            <i class="pi pi-arrow-right"></i>
+          </button>
+
+          <button type="button" class="btn-central">
+            <i class="pi pi-whatsapp"></i>
+            <span>Ver Central de Lembretes WhatsApp</span>
+          </button>
+        </div>
+
+        <div class="section-info-after--btn">
+          <div class="benefit-item">
+            <i class="pi pi-verified"></i>
+            <span>Consultas humanizadas de 45 a 60 minutos</span>
+          </div>
+          <div class="benefit-item">
+            <i class="pi pi-verified"></i>
+            <span>Prescrição digital com envio direto no WhatsApp</span>
+          </div>
+          <div class="benefit-item">
+            <i class="pi pi-verified"></i>
+            <span>Pontualidade estrita (espera média de 8 min)</span>
+          </div>
+          <div class="benefit-item">
+            <i class="pi pi-verified"></i>
+            <span>Aceitamos Particular e principais Convênios</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coluna Direita -->
+      <div class="first-card-info--right">
+        <div class="photo-frame">
+          <img
+            src="assets/foto.png"
+            alt="Fotografia da Clínica Isabel"
+            class="img-photo"
+            (error)="onImageError($event)"
+          />
+
+          <div class="photo-overlay-card">
+            <div class="overlay-icon">
+              <i class="pi pi-clock"></i>
+            </div>
+            <div class="overlay-text">
+              <strong>+45 minutos por consulta</strong>
+              <span>Atendimento calmo, sem pressa e focado em si</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Secção de Estatística -->
+    <div class="first-card-info--last">
+      <div class="number-family-people">
+        <span class="big-number">{{ formattedNumber }}</span>
+        <span class="description-number">
+          Pacientes e famílias atendidas em 12 anos de dedicação.
+        </span>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,18 +1,113 @@
-<div class="section-top--bar">
+<header class="section-top--bar">
+  <!-- Primeiro bloco: Barra institucional escura -->
+  <div class="topbar-first--wrapper">
     <div class="topbar-first--info">
+      <div class="topbar-first--group">
         <span class="first-info">
-            Atendimento Humanizado & Medicina Integrada
+          <i class="pi pi-verified"></i>
+          <span>Atendimento Humanizado &amp; Medicina Integrada</span>
         </span>
+
         <span class="second-info">
-            ZONA 18 CASA 66 CAZEENGA, CAZENGA
+          <i class="pi pi-map-marker"></i>
+          <span>Zona 18, Casa 66, Cazenga</span>
         </span>
+      </div>
 
-        <span class="third-info">
-            <i class="pi pi-phone">(+244) {{ phoneNumber }}</i>
-        </span>
+      <div class="topbar-first--group">
+        <a class="third-info" [href]="'tel:+244' + phoneNumber">
+          <i class="pi pi-phone"></i>
+          <span>(+244) {{ phoneNumber }}</span>
+        </a>
 
-        <span class="whatssap-number">
-            Whatssap 24h : (+244) {{ whatssapNumber }}
-        </span>
+        <a
+          class="whatsapp-number"
+          [href]="'https://wa.me/244' + whatsappNumber"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="pi pi-whatsapp"></i>
+          <span>24h: (+244) {{ whatsappNumber }}</span>
+        </a>
+      </div>
     </div>
-</div>
+  </div>
+
+  <!-- Segundo bloco: Navbar principal -->
+  <div class="topbar-second--wrapper">
+    <div class="topbar-second--info">
+      <a class="brand-area" routerLink="/" (click)="closeMobileMenu()">
+        <div class="icone">
+          <i class="pi pi-heart"></i>
+        </div>
+
+        <div class="title-subtitle">
+          <span class="title">Clínica Isabel</span>
+          <span class="subtitle">SAÚDE INTEGRAL E CUIDADO HUMANO</span>
+        </div>
+      </a>
+
+      <!-- Navegação principal -->
+      <nav
+        class="other-fields"
+        [class.is-open]="mobileMenuOpen"
+        aria-label="Navegação principal"
+      >
+        <a
+          class="nav-link"
+          routerLink="/"
+          routerLinkActive="is-active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          (click)="closeMobileMenu()"
+        >
+          Início
+        </a>
+        <a class="nav-link" routerLink="/especialidades" routerLinkActive="is-active" (click)="closeMobileMenu()">
+          Especialidades
+        </a>
+        <a class="nav-link" routerLink="/corpo-clinico" routerLinkActive="is-active" (click)="closeMobileMenu()">
+          Corpo Clínico
+        </a>
+        <a class="nav-link" routerLink="/ambiente" routerLinkActive="is-active" (click)="closeMobileMenu()">
+          Ambiente &amp; Estrutura
+        </a>
+        <a class="nav-link" routerLink="/prontuario" routerLinkActive="is-active" (click)="closeMobileMenu()">
+          Prontuário (PEP)
+        </a>
+        <a class="nav-link" routerLink="/gestao-bi" routerLinkActive="is-active" (click)="closeMobileMenu()">
+          Gestão BI
+        </a>
+        <a class="nav-link" routerLink="/lembretes" routerLinkActive="is-active" (click)="closeMobileMenu()">
+          Lembretes WhatsApp
+        </a>
+
+        <!-- CTA dentro do menu apenas no mobile -->
+        <a routerLink="/agendar" class="cta-agendar cta-mobile" (click)="closeMobileMenu()">
+          <i class="pi pi-calendar"></i>
+          <span>Agendar Consulta</span>
+        </a>
+      </nav>
+
+      <!-- Ações à direita (CTA desktop + botão hambúrguer) -->
+      <div class="right-actions">
+        <a routerLink="/agendar" class="cta-agendar cta-desktop">
+          <i class="pi pi-calendar"></i>
+          <span>Agendar Consulta</span>
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          aria-label="Abrir menu de navegação"
+          [attr.aria-expanded]="mobileMenuOpen"
+          (click)="toggleMobileMenu()"
+        >
+          <i class="pi" [ngClass]="mobileMenuOpen ? 'pi-times' : 'pi-bars'"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Dica: Idealmente move esta tag para o app.component.html ou usa <router-outlet /> -->
+<app-inicio-component class="section-inicio"></app-inicio-component>
